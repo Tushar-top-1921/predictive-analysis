@@ -1,0 +1,6 @@
+,MAE,RMSE,MAPE_%,R2
+Ridge,46.14,58.28,2.22,0.78
+Linear Regression,56.56,68.84,2.73,0.69
+Gradient Boosting,108.34,132.58,4.99,-0.14
+Random Forest,114.07,137.19,5.24,-0.22
+Seasonal naive (baseline),159.4,165.96,7.53,-0.78
